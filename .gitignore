@@ -1,0 +1,60 @@
+# Virtual environments
+
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Private financial data
+
+data/
+imports/
+exports/
+backups/
+
+# Databases
+
+*.db
+*.sqlite
+*.sqlite3
+
+# Financial documents
+
+*.csv
+*.xls
+*.xlsx
+*.pdf
+
+# Private configuration files
+
+config/categories.yaml
+config/rules.yaml
+
+# Logs
+
+*.log
+
+# IDE settings
+
+.vscode/
+.idea/
+
+# macOS
+
+.DS_Store
+
+# Windows
+
+Thumbs.db
+Desktop.ini
